@@ -82,6 +82,8 @@
 		"A huge multiblock structure used to create &lLunar Technium Ingots&r."
 		""
 		"Now requires a heat in crafting &lTechnium&r. Uses &lMekanism&r heat"
+		""
+		"[\"\", {\"text\": \"Click here to see the structure of \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Lunar Technium Machine\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/lunar_technium.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}]"
 	]
 	quest.032C6576D6D8F727.quest_desc: ["This is from &lMoon Stone Dust&r"]
 	quest.032C6576D6D8F727.quest_subtitle: "&l&3Lunar Technium Part&r&r"
@@ -133,6 +135,8 @@
 		"A huge multiblock structure used to create &lUltimate Technium Ingots&r."
 		""
 		"Now requires chemicals in crafting &lTechnium&r"
+		""
+		"[\"\", {\"text\": \"Click here to see the structure of \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Ultimate Technium Machine\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/ultimate_technium.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}]"
 	]
 	quest.097D5C49B448F3B9.quest_desc: ["Reduces the total time to grow crops, up to 3 can be placed in the &lCloche&r"]
 	quest.09827A07A75DF349.quest_desc: ["A nice rod"]
@@ -185,6 +189,8 @@
 		"If that is still not enough, build the &lLarge&r type: a gigantic &l9x9&r multiblock with far higher production capacity. Its size ranges from &l9 x 5 x 9&r (minimum) to &l9 x 18 x 9&r (maximum)."
 		""
 		"Not sure how to build it? Don't worry: JEI has a &lBuilding&r tab with a &lPreview&r button that shows how the &lThermal Evaporation Plant&r is built."
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Thermal Evaporation Plant\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:mods/mekanism.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
 	]
 	quest.0EFE2EA2AEE1E8FB.quest_desc: [
 		"&lVillager Trades&r are disabled and &lWandering Traders&r do not spawn!"
@@ -203,13 +209,21 @@
 		"Can also be used to create &lEmpowered Oil&r"
 	]
 	quest.1025BFD3B7686103.quest_desc: ["Seems pretty useless. &lDiamonds&r before gold feels strange "]
-	quest.106BD139F3CAB463.quest_desc: ["Can extract whatever &lDimensional Ore&r you place inside the structure. RF and time will vary. The &lDimensional Ore Extractor Placer&r will only place the frame, you must put your chosen dimensional ore inside"]
+	quest.106BD139F3CAB463.quest_desc: [
+		"Can extract whatever &lDimensional Ore&r you place inside the structure. RF and time will vary. The &lDimensional Ore Extractor Placer&r will only place the frame, you must put your chosen dimensional ore inside"
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Dimensional Ore Extractor\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/dimensional_ore_extractors.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.1092DD1D298FA2C9.quest_desc: ["Unlocks a &lWireless Charger&r, which charges items in a players inventory up 128 blocks away! Works with &lCurios&r as well"]
 	quest.10A61FF7B8C47750.quest_desc: ["Thanks, i guess"]
 	quest.10AFC37627A5BDD7.quest_desc: ["This is where the fluid comes out"]
 	quest.10B32E1B6DDCDD69.quest_desc: ["Allows you to collect cobblestone automatically "]
 	quest.1132449608CC9B24.quest_desc: ["Made inside the &lPowered Crusher&r"]
-	quest.11374EF234EBD027.quest_desc: ["Allows the sorting of items, see the guide book for more information on how to use"]
+	quest.11374EF234EBD027.quest_desc: [
+		"Allows the sorting of items"
+		""
+		"[\"\", {\"text\": \"For more information about \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Pipes\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:gameplay/pipes.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.1149674B45943F10.quest_desc: ["Allows you to recycle some unused items"]
 	quest.114DAE1A7C9139F1.quest_desc: ["Made inside the &lPressurized Reaction Chamber&r from its ore varient, both &lNether&r and &lDimensional Varients&r work"]
 	quest.11756D42BEF55DDA.quest_desc: ["Basic shears"]
@@ -252,6 +266,8 @@
 		"A huge multiblock structure used to create &lEnd Technium Ingots&r."
 		""
 		"Now requires a minimum height level in crafting &lTechnium&r"
+		""
+		"[\"\", {\"text\": \"Click here to see the structure of \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"End Technium Machine\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/end_technium.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}]"
 	]
 	quest.15162CAC2C5ED379.quest_desc: ["A more sturdy casing, these blocks can be collected with a wrench"]
 	quest.1524E6C567EBC7F9.quest_desc: ["Made inside the &lInterdimensional Infuser&r"]
@@ -263,9 +279,9 @@
 	quest.158E6B1AC3E1437A.quest_desc: [
 		"The peak of simulation! Runs up to 25 &6Self Aware&r Data Models concurrently"
 		""
-		"You can hold G on this block in JEI for some more useful information"
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Data Center\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:mods/hnn_data_center.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
 	]
-	quest.15E6A11E3325137D.quest_desc: ["Converts &lNuclear Waste&r into &lPlotonium&r. This machine will radiate your base if broken with radioactive materials inside"]
+	quest.15E6A11E3325137D.quest_desc: ["Converts &l&#413626Nuclear Waste&r into &l&#1E7D87Plotonium&r. This machine will radiate your base if broken with radioactive materials inside"]
 	quest.15F835CD334040B1.quest_desc: ["A nice block"]
 	quest.161B4D2963F205F1.quest_desc: ["Providing more of these in the range of the Eye Crafter will increase its speed"]
 	quest.164B6FAB9100BA01.quest_desc: ["Comes in 2 and 3 variants"]
@@ -289,12 +305,18 @@
 	quest.1736CCBC0F8B3CB8.quest_desc: ["A nice rod"]
 	quest.1736CCBC0F8B3CB8.quest_subtitle: "&e&lEnd Technium Part&r&r"
 	quest.1743EA1ABE7F6661.quest_desc: ["Simple shears"]
-	quest.17455D6476E03296.quest_desc: ["Allows the sorting of fluids, see the guide book for more information on how to use"]
+	quest.17455D6476E03296.quest_desc: [
+		"Allows the sorting of fluids"
+		""
+		"[\"\", {\"text\": \"For more information about \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Pipes\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:gameplay/pipes.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.1757F2A54B7E06B9.quest_desc: ["Found inside &lThe Nether&r, a &lDigital Miner&r can be used to collect this quicker"]
 	quest.178E2312A0BFE050.quest_desc: [
-		"A huge multiblock structure used to create &lEnd Technium Ingots&r."
+		"A huge multiblock structure used to create &lFinal Technium Ingots&r."
 		""
 		"Now requires thunder weather"
+		""
+		"[\"\", {\"text\": \"Click here to see the structure of \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Final Technium Machine\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/final_technium.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}]"
 	]
 	quest.17BCE6CC64C79DFE.quest_desc: ["Power for the &lFluidizer&r"]
 	quest.17DE850E2399B19E.quest_desc: ["Using this unlocks &lFTB Ultimine&r, allowing you to mine up to 64 blocks at once"]
@@ -321,6 +343,8 @@
 		"A huge multiblock structure used to create &lHellish Technium Ingots&r."
 		""
 		"Now requires a specific dimension in crafting &lTechnium&r"
+		""
+		"[\"\", {\"text\": \"Click here to see the structure of \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Hellish Technium Machine\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/hellish_technium.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}]"
 	]
 	quest.1A00BCA369503368.quest_desc: ["&lSmelted&r or &lBlasted&r &4&lRedstone Ore Piece&r&r"]
 	quest.1A00BCA369503368.quest_subtitle: "&l&7&oAdvanced Technium Part&r&r&r"
@@ -398,7 +422,11 @@
 	quest.21CBA4B0D9ADBA2D.quest_desc: ["Part of the &lJet Suit&r, protects from &lRadiation&r and provides Flight"]
 	quest.21F12D5AC49E209D.quest_desc: ["Made inside the &lTechnium Compressor&r"]
 	quest.220755EE4A2E9143.quest_desc: ["Allows &lAnglesite&r to be directly obtained "]
-	quest.2209EB068AA919FE.quest_desc: ["The &lResearcher&r allows you to Research new Materials, Machines and Mods"]
+	quest.2209EB068AA919FE.quest_desc: [
+		"The &lResearcher&r allows you to Research new Materials, Machines and Mods"
+		""
+		"[\"\", {\"text\": \"For more information about \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Research\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:gameplay/research.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.221592A59487802C.quest_desc: ["Allows the making of &lGears&r more efficiently"]
 	quest.225AD8B1A8CC13BF.quest_desc: ["A nice gear"]
 	quest.225AD8B1A8CC13BF.quest_subtitle: "&l&7&oAdvanced Technium Part&r&r&r"
@@ -468,7 +496,11 @@
 	quest.2C866E5624EFF5EC.quest_desc: ["&lEnriched Dirty Dust&r"]
 	quest.2C9C5CAA8F3E90DF.quest_desc: ["Can be made in the &lSolidifier&r"]
 	quest.2C9C5CAA8F3E90DF.quest_subtitle: "&l&6&oBasic Technium Part&r&r"
-	quest.2CFE90E35E66724F.quest_desc: ["A huge multiblock to obtain &lOil&r from &lThe Nether&r"]
+	quest.2CFE90E35E66724F.quest_desc: [
+		"A huge multiblock to obtain &lOil&r from &lThe Nether&r"
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Oil Pump\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/oil_pump.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.2D197D7521FF6C10.quest_desc: ["If your replication machines are all connected you can access all the information from inside the &lTermial&r. Also allows you to craft items from inside"]
 	quest.2D59DBA6CEDA9211.quest_desc: ["Provides a better base for better blocks and machines"]
 	quest.2D5B54661E6C6B91.quest_desc: ["Squeezes the &lOil&r out of &lCanola&r"]
@@ -479,7 +511,7 @@
 	quest.2E818BD882DB685D.quest_desc: ["Makes your chemicals last longer in &lMechanism&r machines"]
 	quest.2E8F060A959C36BE.quest_desc: ["Found inside &lThe Nether&r, a &lDigital Miner&r can be used to collect this quicker"]
 	quest.2E8FEBF72A5FA226.quest_desc: ["Allows you to craft &lAlien Mob Data Models&r"]
-	quest.2E9774CC10710C35.quest_desc: ["Converts &lNuclear Waste&r into &lPolonium&r. This machine will radiate your base if broken with radioactive materials inside"]
+	quest.2E9774CC10710C35.quest_desc: ["Converts &l&#413626Nuclear Waste&r into &l&#19785EPolonium&r. This machine will radiate your base if broken with radioactive materials inside"]
 	quest.2E9D8508DDC7D27C.quest_desc: ["Used to mine &lStone&r underground"]
 	quest.2EC38F8E06E8B490.quest_desc: ["A block of bronze"]
 	quest.2EC38F8E06E8B490.quest_subtitle: "&l&7&oAdvanced Technium Part&r&r&r"
@@ -510,7 +542,11 @@
 	quest.30B2B2E28FF464FE.quest_desc: ["Allows the&l Rock Enricher&r to create &lAndesite&r"]
 	quest.30D6C98EAFB63C07.quest_desc: ["Made inside a &lCrusher&r"]
 	quest.30EA8D4EF514F5F4.quest_desc: ["Right Click on the front of a controller to place the strucutre (must have all the blocks)"]
-	quest.30FFEF26698DD916.quest_desc: ["The &lMoon Quarry&r allows the creation of &lMoon Stone Dust&r from &lMoon Cobblestone&r"]
+	quest.30FFEF26698DD916.quest_desc: [
+		"The &lMoon Quarry&r allows the creation of &lMoon Stone Dust&r from &lMoon Cobblestone&r"
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Moon Quarry\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/moon_quarry.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.312152E380856FAE.quest_desc: ["Just like normal bricks"]
 	quest.312152E380856FAE.quest_subtitle: "&l&3Lunar Technium Part&r&r"
 	quest.316D284633B0FC2A.quest_desc: ["Allows you to recycle some unused fluids"]
@@ -525,7 +561,11 @@
 	quest.32E491D15303E893.quest_desc: ["Unlocks a Simple Auto Crafting Table"]
 	quest.32EA60F0550234C1.quest_desc: ["Enter &lThe Nether&r. If you are not wearing a &lHeat Protection Curio&r you will burn in here!"]
 	quest.32EA60F0550234C1.title: "The Nether"
-	quest.32EE5B52B91F4BF8.quest_desc: ["The &lResearch Crafter&r can be used to craft new items using your &lBlueprints&r"]
+	quest.32EE5B52B91F4BF8.quest_desc: [
+		"The &lResearch Crafter&r can be used to craft new items using your &lBlueprints&r"
+		""
+		"[\"\", {\"text\": \"For more information about \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Research\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:gameplay/research.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.330F77414A45BCD3.quest_desc: ["Made inside the &lArc Furnace&r"]
 	quest.335484A17ED7350B.quest_desc: ["Requires a lot of power to produce &lUranium&r"]
 	quest.33C4C50E9F187BF6.quest_desc: ["The next tier of &lTechnium&r"]
@@ -576,7 +616,11 @@
 	quest.37E5515086CCD4C0.quest_desc: ["Made inside the &lLoot Fabricatior&r"]
 	quest.380D2B7D70B222DF.quest_desc: ["The heart of Casting "]
 	quest.38315E2DB3488C41.quest_desc: ["A Crafting Ingredient"]
-	quest.3832E2C99870FC12.quest_desc: ["The brains of the reactor"]
+	quest.3832E2C99870FC12.quest_desc: [
+		"The brains of the reactor"
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Extreme Reactors\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:mods/extreme_reactors.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.3856C92031398346.quest_desc: ["Eye see you crafting over there"]
 	quest.3856C92031398346.quest_subtitle: "pink"
 	quest.387D214713BD6BF2.quest_desc: ["Allows the crafting of &lElite Miners.&r These make double the amount compared to &lAdvanced Miners&r"]
@@ -585,7 +629,11 @@
 	quest.3939AB38E2606E3B.quest_desc: ["Made from &lRaw Material&r in a &lCrusher&r"]
 	quest.395B58B75ECF34B2.quest_desc: ["Simple local flight"]
 	quest.396506AC5DA6615B.quest_desc: ["&lSmart Crafting&r on the go "]
-	quest.39B27FAC187F5E0C.quest_desc: ["A better Kiln"]
+	quest.39B27FAC187F5E0C.quest_desc: [
+		"A better Kiln"
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Alloy Kiln\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/alloy_kiln.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.39BC8E83729DD648.quest_desc: ["Made when processing &lRuby, Sapphire&r and &lPeridot&r"]
 	quest.39BC8E83729DD648.quest_subtitle: "&l&0Hellish Technium Part&r&r"
 	quest.39E133346EC5738B.quest_desc: ["Can be made in the &lSolidifier&r"]
@@ -660,7 +708,11 @@
 	quest.41DE4B7C762DBDDD.quest_desc: ["Woah"]
 	quest.41DF22E33B6B46A0.quest_desc: ["&lMolten Coal&r can be obtained when melting &lCharcoal, &lMini Charcoal&r or &lCharcoal Dust&r in the Controller"]
 	quest.421CAB71DE919312.quest_desc: ["That like end game right!"]
-	quest.4262DC3C15273494.quest_desc: ["The &lTurbine&r can be used to create large amounts of power from &lSteam&r"]
+	quest.4262DC3C15273494.quest_desc: [
+		"The &lTurbine&r can be used to create large amounts of power from &lSteam&r"
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Extreme Reactors\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:mods/extreme_reactors.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.428D51D0B5DF5295.quest_desc: ["Obtained in the &lFurnace&r by &lSmelting Cobblestone&r"]
 	quest.4296168019E02456.quest_desc: ["Used for some pretty advanced AE&l2&r "]
 	quest.42AEF379BA248070.quest_desc: ["Makes your &lMechanism&r machines faster but use more power!"]
@@ -668,7 +720,11 @@
 	quest.431FFFFC2D686F6F.quest_desc: ["Thats a lot!"]
 	quest.4330A91B07B29A42.quest_desc: ["Made inside the &lTechnium Compressor&r"]
 	quest.43AAFECB58D05B68.quest_desc: ["Made from &lCyanite&r in a &lReprocessor&r. A better fuel in a &lReactor&r"]
-	quest.43CB79B36E9A7D1D.quest_desc: ["Passively collects &lWater&r at 1mb per tick"]
+	quest.43CB79B36E9A7D1D.quest_desc: [
+		"Passively collects &lWater&r at 1mb per tick"
+		""
+		"[\"\", {\"text\": \"For more information about \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Pumps\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:gameplay/pump.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.43D6EA4605E23805.quest_desc: ["A hotter &lFurnace&r. Can be used to turn &lCobblestone&r straight into &lSmooth Stone&r"]
 	quest.441B845CE0BD714C.quest_desc: [
 		"Allows the creation of &lPure Matter&r"
@@ -691,7 +747,11 @@
 	quest.462C80341227BDB0.title: "Axe"
 	quest.46822F1CB547D11E.quest_desc: ["The &lEye Crafter&r uses energy and items to create various different eyes"]
 	quest.46822F1CB547D11E.title: "Eye Crafter"
-	quest.46B1A6A644FB964A.quest_desc: ["Allows up to 3 different &lDimensional Ores&r to be produced"]
+	quest.46B1A6A644FB964A.quest_desc: [
+		"Allows up to 3 different &lDimensional Ores&r to be produced"
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Dimensional Ore Extractor\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/dimensional_ore_extractors.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.46B8DBEE30CEA5CD.quest_desc: ["A nice block"]
 	quest.46B8DBEE30CEA5CD.quest_subtitle: "&l&3Lunar Technium Part&r&r"
 	quest.470CAA8FE5F0E5C0.quest_desc: ["Unlocks &lInfinity Cells&r, which store an endless supply of some &lItems&r and &lFluids&r"]
@@ -708,6 +768,8 @@
 		"A huge multiblock structure used to create &lAdvanced Technium Ingots&r."
 		""
 		"Now requires fluids in crafting &lTechnium&r"
+		""
+		"[\"\", {\"text\": \"Click here to see the structure of \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Advanced Technium Machine\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/advanced_technium.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}]"
 	]
 	quest.4804DE10176710E3.quest_desc: ["Elite Miners produce 4 items at a time!"]
 	quest.4842BBC3C9696806.quest_desc: ["Thats a lot!"]
@@ -745,9 +807,11 @@
 	quest.4BBFF3B96CED4FAC.quest_desc: ["A blank &lSingularity&r to work with"]
 	quest.4BD4A130F916D041.quest_desc: ["&lPolonium&r and &lUnstable Matter&r"]
 	quest.4BE196D2143470C7.quest_desc: [
-		"Uses radioactive materials to produce &lNuclear Waste&r and power. Huge multiblock structure. "
+		"Uses radioactive materials to produce &l&#413626Nuclear Waste&r and &l&4Power&r. Huge multiblock structure. "
 		""
-		"Produces some energy, however its main purpose it to produce waste"
+		"It also generates a large amount of power while it runs."
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Nuclear Reactor\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/nuclear_reactor.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
 	]
 	quest.4BE1AEF38A7B7536.quest_desc: ["Mines a 3x3 area"]
 	quest.4BF09914266002CF.quest_desc: ["Used to create a \"big\" reactor"]
@@ -798,7 +862,11 @@
 	quest.50DF9640E4C2EC78.quest_desc: ["Allows you to make &lMini Coal&r directly in the &lSolidifier&r"]
 	quest.513817E07AAA08AC.quest_desc: ["Made inside the &lEnder Crafter&r"]
 	quest.5150AEB0840FE0EE.quest_desc: ["Provides a better base for better blocks and machines"]
-	quest.515779B505E5D0A1.quest_desc: ["The &lBasic Miner&r allows for the passive collection of certain block like &lCobblestone, Stone, Sand, Gravel, Clay and Grout&r"]
+	quest.515779B505E5D0A1.quest_desc: [
+		"The &lBasic Miner&r allows for the passive collection of certain block like &lCobblestone, Stone, Sand, Gravel, Clay and Grout&r"
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Miners\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/miners.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.516C6DC67A804087.quest_desc: ["When used in a &lLoot Fabricatior &rproduces this mobs items"]
 	quest.51F6C44EE630F91C.quest_desc: ["Made inside the &lIndustrial Strainer&r"]
 	quest.5219D6050C814F9C.quest_desc: ["Smelted &lGold Dust&r"]
@@ -909,7 +977,11 @@
 	quest.5B91D71F57CA5ECD.quest_desc: ["Using the &lPiston&r and &lRedstone Engineering &rblock you can create a &lMetal Press&r. This allows you to create&l Plates, Wires, Gears&r and much more by just using ingots."]
 	quest.5B91D71F57CA5ECD.title: "Metal Press"
 	quest.5BA029384D9B608D.quest_desc: ["Allows the&l Rock Enricher&r to create &lGranite&r"]
-	quest.5BACBB4F61A69430.quest_desc: ["The &lItem Batcher&r moves all items in its filter at once.&l Blue&r is input and &lOrange&r is output. Useful for automating &lModular Machinery&r using a single &lItem Input!&r"]
+	quest.5BACBB4F61A69430.quest_desc: [
+		"The &lItem Batcher&r moves all items in its filter at once. "
+		""
+		"&l&1Blue&r is input and &l&6Orange&r is output."
+	]
 	quest.5BD9A92ED3ED17A3.quest_desc: ["Makes the &lCloche&r produce more of its main output, up to 3. Growing &lSaplings Wood&r is its main output"]
 	quest.5BE16EC567FBE306.quest_desc: ["Double block of &lFlesh&r"]
 	quest.5BE16EC567FBE306.quest_subtitle: "&l&a&oUltimate Technium Part&r&r&r"
@@ -955,10 +1027,18 @@
 	quest.60821E270DEB132A.quest_desc: ["A nice gear"]
 	quest.60821E270DEB132A.quest_subtitle: "&l&0Hellish Technium Part&r&r"
 	quest.6084CC24C07515D4.quest_desc: ["Allows &lQuartz&r to be directly obtained "]
-	quest.608F27DF02EE7DCF.quest_desc: ["&lThe Interdimensional Infuser&r can infuse our items with energy from another &lPlanets&r"]
+	quest.608F27DF02EE7DCF.quest_desc: [
+		"&lThe Interdimensional Infuser&r can infuse our items with energy from another &lPlanets&r"
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Interdimensional Infuser\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/interdimensional_infuser.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.60B9BB29ECBF2C64.quest_desc: ["A barrel which can store &lNuclear Waste&r. Will decay"]
 	quest.60BE0700CA919BF6.quest_desc: ["Allows the mining of &lDirt&r like blocks in a 3x3 area"]
-	quest.60F506FC563D110C.quest_desc: ["Techopolis 3 can be played in Hexlands, Default, Superflat, Skyblock and Skygrid. Some world types will have additional recipes and features to help you"]
+	quest.60F506FC563D110C.quest_desc: [
+		"Techopolis 3 can be played in Hexlands, Default, Superflat, Skyblock and Skygrid. Some world types will have additional recipes and features to help you"
+		""
+		"[\"\", {\"text\": \"For more information about \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"World Types\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:gameplay/world_types.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.61341E3493ED49A4.quest_desc: ["Powers the &lEnder Crafter&r. The more you have the faster the crafting"]
 	quest.619E903B2CA73254.quest_desc: ["Made with the &lBottler&r using &lCreosote Oil, HOP Grahite Dust&r and a &lRod Mold&r"]
 	quest.61BC9814DB13B72E.quest_desc: ["Please read the quests in this section; they will provide a lot of useful information."]
@@ -966,7 +1046,11 @@
 	quest.621CB46DAD84AE84.quest_desc: ["A mix of &lSand,&r &lGravel&r and &lClay&r"]
 	quest.621F656A6E3506AD.quest_desc: ["Using logs and an axe you can make a crafting table"]
 	quest.623E8B19B918318F.quest_desc: ["Used to Indentify items, these can be saved onto Memory Chips"]
-	quest.6246E91DC5BFEEC0.quest_desc: ["Better way to get fluids "]
+	quest.6246E91DC5BFEEC0.quest_desc: [
+		"Better way to get fluids "
+		""
+		"[\"\", {\"text\": \"For more information about \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Pumps\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:gameplay/pump.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.62915A582CCFF6AD.quest_desc: ["Reduces the total time to grow crops, up to 3 can be placed in the &lCloche&r"]
 	quest.62A2D5F830C78BC9.quest_desc: ["You can use the Stonecutter to craft &l&zColored Grasses&r. Once placed, use Bone Meal on them to grow &l&zColored Flowers&r."]
 	quest.62AD904AF9F057C7.quest_desc: ["Advanced Miners produce 2 items at a time!"]
@@ -981,7 +1065,11 @@
 	quest.6390449292A46ECB.quest_desc: ["Unlocks &lCompressed Furnaces&r, allows for multiple recipes inside a single furnace. Also has &lBlast Furnaces&r"]
 	quest.63F246401C62E29C.quest_desc: ["Made inside the Casting Solidifier"]
 	quest.63F489CC590E6B73.quest_desc: ["High end resource"]
-	quest.63FD58A85CDCB592.quest_desc: ["Uses the power of other dimensions to infuse our stuff "]
+	quest.63FD58A85CDCB592.quest_desc: [
+		"Uses the power of other dimensions to infuse our stuff "
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Dimensional Infuser\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/dimensional_infuser.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.64142A6E7C0D6469.quest_desc: ["&lRocks&r can be crafted into &lCobblestone&r"]
 	quest.64420CE0DEE3B4C2.quest_desc: ["Allows the simulation of &lGhasts&r"]
 	quest.644623E7553F227B.quest_desc: ["Made inside the &lInscriber&r"]
@@ -989,6 +1077,8 @@
 		"A huge multiblock structure used to create &lElite Technium Ingots&r."
 		""
 		"Now requires power in crafting &lTechnium&r"
+		""
+		"[\"\", {\"text\": \"Click here to see the structure of \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Elite Technium Machine\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/elite_technium.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}]"
 	]
 	quest.649B75C17504F3C5.quest_desc: ["&lBrine&r can be pumped into the&l Dimensional Infuser&r to produce &lFluorite Dust&r"]
 	quest.64A466CE70C915F1.quest_desc: ["Eye see you crafting over there"]
@@ -1014,7 +1104,11 @@
 	quest.66B53A2009510723.quest_desc: ["Thanks for playing &lTechopolis 3&r. I hope you enjoyed the pack please leave any feedback and suggestions in the discord"]
 	quest.66B6D2242D0D62C5.quest_desc: ["The next tier of &lTechnium&r. You did it thanks for playing &lTechopolis 3&r, there more if your prepared to continue..."]
 	quest.66B6D2242D0D62C5.quest_subtitle: "&e&lEnd Technium Part&r&r"
-	quest.6721CA63AFCAA96B.quest_desc: ["Uses energy, fluids and an item to reprocess into something new"]
+	quest.6721CA63AFCAA96B.quest_desc: [
+		"Uses energy, fluids and an item to reprocess into something new"
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Reprocessor\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/reprocessor.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.675DC6355C5C14A4.quest_desc: ["Crushed up &lLava Planks&r"]
 	quest.6777003856F4BE5F.quest_desc: ["Allows single item output"]
 	quest.67921496F57AAC5D.quest_desc: ["Smelted &lChorus Fruit&r"]
@@ -1034,6 +1128,8 @@
 		"The &lAncient Infuser&r is a huge Multiblock Structure which uses power, chemicals and fluids create &lAncient Debris&r. "
 		""
 		"&lDebris&r must be placed on the &lBeacon&r blocks to be converted"
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Ancient Infuser\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/ancient_infuser.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
 	]
 	quest.689E8142E81D09C1.quest_desc: [
 		"Can be used to grow &lSaplings&r and &lCrops&r for you"
@@ -1072,6 +1168,8 @@
 		"A more automatic way to get &lPurifying Water&r"
 		""
 		"Produces 1mb of &lPurifying Water&r from 2mb of &lWater&r. Technium Machine Frames can be used to make this faster."
+		""
+		"[\"\", {\"text\": \"For more information about \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Water Purifier\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:gameplay/water_purifier.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
 	]
 	quest.6B1EBB558E0E41B3.quest_desc: ["Portable Energy used in some machines"]
 	quest.6B32203AAD3861F4.quest_desc: ["Allows you to insert into and machine from anywhere"]
@@ -1128,7 +1226,11 @@
 	quest.6F8A6B00A241378D.quest_desc: ["A simple automatic crafting table"]
 	quest.6F99F03829A647AB.quest_desc: ["A nice gear"]
 	quest.6F99F03829A647AB.quest_subtitle: "&l&3Lunar Technium Part&r&r"
-	quest.6F9F4C26A700CED7.quest_desc: ["A huge multiblock structure used to create &lBasic Technium Ingots&r. Requires 9 different items to craft, each slot is locked for that specific item to make automation easier"]
+	quest.6F9F4C26A700CED7.quest_desc: [
+		"A huge multiblock structure used to create &lBasic Technium Ingots&r. Requires 9 different items to craft, each slot is locked for that specific item to make automation easier"
+		""
+		"[\"\", {\"text\": \"Click here to see the structure of \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Basic Technium Machine\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/basic_technium.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}]"
+	]
 	quest.6FD585D0DB077A75.quest_desc: ["Smelted &lDusts&r"]
 	quest.6FD5BDEB4A1C538D.quest_desc: ["Shiny"]
 	quest.700C1F12B1018882.quest_desc: ["All the power"]
@@ -1151,10 +1253,18 @@
 	quest.721F05A90997BD3F.quest_desc: ["Provide the Basic Technium Machine will all the resources it needs to get your first technium ingot"]
 	quest.7274579A211437D9.quest_desc: ["This can be added to a &lController Multiblock&r to allow your &lController&r to make &lAlloys&r "]
 	quest.727F2BFFFD189288.quest_desc: ["A &lCopper Focus&r can be used to get more&l Copper Ore Pieces &rfrom your &lStone&r"]
-	quest.72A1260F7EBBBE8C.quest_desc: ["Can be used to turn items into fluids "]
+	quest.72A1260F7EBBBE8C.quest_desc: [
+		"Can be used to turn items into fluids "
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Extreme Reactors\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:mods/extreme_reactors.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.72B3A37A09994640.quest_desc: ["A simple digging tool"]
 	quest.72DA0F2FE18017B9.quest_desc: ["A spical cable used to move &lMatter&r and &lPower&r"]
-	quest.73058C76507C88CC.quest_desc: ["Much better fluid collection"]
+	quest.73058C76507C88CC.quest_desc: [
+		"Much better fluid collection"
+		""
+		"[\"\", {\"text\": \"For more information about \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Pumps\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:gameplay/pump.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.7330EA4CC2EE4E5B.quest_desc: ["Made inside the &lCombiner&r"]
 	quest.733B7101FEF02C8F.quest_desc: ["Made on the &lEmpowerer&r"]
 	quest.73524FA07A7BA2CD.quest_desc: ["Made on the &lEmpowerer&r"]
@@ -1245,7 +1355,11 @@
 	quest.7BBFFDBEFB33CBE5.quest_desc: ["Can be used to transfer power, items, gas, heat and fluids wirelessly"]
 	quest.7BCA56579DE2D6DA.quest_desc: ["Turns Canola Oil into Refined Canola Oil"]
 	quest.7BCD2B09AF07B28A.quest_desc: ["Made inside the &lRock Washer&r"]
-	quest.7BD76766F64D6765.quest_desc: ["The &lIndustrial Strainer&r can be used to find useful materials from some &lDusts&r"]
+	quest.7BD76766F64D6765.quest_desc: [
+		"The &lIndustrial Strainer&r can be used to find useful materials from some &lDusts&r"
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Industrial Strainer\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/industrial_strainer.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.7BE181E727195DFF.quest_desc: ["&lCrafted Ore Pieces&r"]
 	quest.7BEE2BACAA3C2DAC.quest_desc: ["Made inside the &lTechnium Compressor&r"]
 	quest.7C56CD67F68BBC10.quest_desc: ["Can be used to place the Interdimensional Infuser, the inside will need at least &l24 Dimensional Ores&r inside from this chapter to work!"]
@@ -1286,11 +1400,19 @@
 	quest.7E3049ECED0ED38F.quest_desc: ["Allows you to craft blocks in the Solidifier, Molten stone can be turned into stone"]
 	quest.7E37BAB9BBB7B6C4.quest_desc: ["Such a compressed ingot"]
 	quest.7E37BAB9BBB7B6C4.quest_subtitle: "&5&lFinal Technium Part&r&r"
-	quest.7E40BDDD788324CB.quest_desc: ["The heart of &lCasting&r"]
+	quest.7E40BDDD788324CB.quest_desc: [
+		"The heart of &lCasting&r"
+		""
+		"[\"\", {\"text\": \"For more information about \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Casting\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:mods/casting.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.7E551B3EEF042958.quest_desc: ["A simple &lFurnace&r"]
 	quest.7E6B36EA11603917.quest_desc: ["A large amount of &lCobblestone&r"]
 	quest.7E93D28AC288DC0B.quest_desc: ["&lPurifying Salt Mulch&r can be made more efficently in the &lPurification Chamber&r"]
-	quest.7EBFCCB550E8DBDF.quest_desc: ["Multiblock Empowerer which is easier to automate than the regular Empowerer"]
+	quest.7EBFCCB550E8DBDF.quest_desc: [
+		"Multiblock Empowerer which is easier to automate than the regular Empowerer"
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Super Empowerer\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,techopolis:guide,techopolis:custom_machinery/super_empowerer.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.7ED9959F38B73908.quest_desc: ["The best protection, never runs out"]
 	quest.7F81760FA260294B.quest_desc: [
 		"Custom Machinery is the heart of Techopolis 3. Includes a lot of multiblock machines as well a simple machines."
